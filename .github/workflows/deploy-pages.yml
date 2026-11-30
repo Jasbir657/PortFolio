@@ -27,14 +27,14 @@ jobs:
         with:
           node-version: 22
           cache: npm
-          cache-dependency-path: Portfolio/Porfolio/package-lock.json
+          cache-dependency-path: Portfolio/porfolio/package-lock.json
 
       - name: Install dependencies
-        working-directory: Portfolio/Porfolio
+        working-directory: Portfolio/porfolio
         run: npm ci
 
       - name: Build site
-        working-directory: Portfolio/Porfolio
+        working-directory: Portfolio/porfolio
         run: npm run build
 
       - name: Configure GitHub Pages
@@ -43,7 +43,7 @@ jobs:
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: Portfolio/Porfolio/dist
+          path: Portfolio/porfolio/dist
 
   deploy:
     environment:
