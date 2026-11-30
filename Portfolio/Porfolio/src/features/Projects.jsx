@@ -9,7 +9,7 @@ const projects = [
     description:
       "A complete shopping platform featuring user authentication, product management, and a dedicated seller dashboard.",
     tech: ["React", "Redux Toolkit", "Node.js", "MongoDB"],
-    image: "/Shopease.png",
+    image: `${import.meta.env.BASE_URL}Shopease.png`,
     live: "frontend-ecom-six.vercel.app",
     github: "https://github.com/Jasbir657/Full-Stack-Ecom.git",
   },
@@ -20,7 +20,7 @@ const projects = [
     description:
       "A Reusable Tool-Tip component to use in the Project in TypeScript",
     tech: ["React", "TypeScript",],
-    image: "/Tool-Tip.png",
+    image: `${import.meta.env.BASE_URL}Tool-Tip.png`,
     live: " https://jasbir657.github.io/Ease-UI/",
     github: "https://github.com/Jasbir657/Ease-UI.git",
   },
@@ -31,7 +31,7 @@ const projects = [
     description:
       "A modern shopping interface designed with responsive layouts, product browsing, and smooth navigation.",
     tech: ["React", "Tailwind CSS", "React Router"],
-    image: "/Skymart sss.png",
+    image: `${import.meta.env.BASE_URL}Skymart sss.png`,
     live: "https://jasbir657.github.io/Skymart-/",
     github: "https://github.com/Jasbir657/Skymart-.git",
   },

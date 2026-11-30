@@ -66,7 +66,7 @@ const App = () => {
           loop
           playsInline
           className="absolute inset-0 h-full w-full object-cover opacity-30"
-          src="/167780-837429027_medium.mp4"
+          src={`${import.meta.env.BASE_URL}167780-837429027_medium.mp4`}
         />
 
         {/* Dark Overlay */}

@@ -36,7 +36,7 @@ export default function Footer() {
 
             {/* Resume */}
             <a
-              href="/Jasbir-Singh-Resume.pdf"
+              href={`${import.meta.env.BASE_URL}Jasbir-Singh-Resume.pdf`}
               download="Jasbir-Singh-Resume.pdf"
               className="flex items-center gap-2 rounded-full bg-[#cfcaca] px-5 py-3 text-[#0A0A0A] transition-all duration-300 hover:bg-white"
             >
